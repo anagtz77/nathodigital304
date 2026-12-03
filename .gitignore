@@ -1,0 +1,30 @@
+
+# ── Variables de entorno ──
+# Solo se ignora el .env del BACKEND (puede tener SECRET_KEY o contraseñas).
+# El frontend/.env SÍ se sube: solo tiene la dirección de la API.
+backend/.env
+backend/*.env
+
+*.local
+
+# ── Python / Django ──
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# ── React / Node ──
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# ── Sistema / editores ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
