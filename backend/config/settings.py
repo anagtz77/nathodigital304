@@ -137,7 +137,23 @@ MAILERS = {
     },
 }
 
-CORS_ALLOWED_ORIGINS=os.getenv(
-    'CORS_ALLOWED_ORIGINS',
-    'http://localhost:5173, http://127.0.0.1:5173',
-).split(',')
+# CORS: el frontend de Vite corre en el puerto 5173.
+# .strip() quita los espacios que quedan después de cada coma.
+CORS_ALLOWED_ORIGINS = [
+    origen.strip()
+    for origen in os.getenv(
+        'CORS_ALLOWED_ORIGINS',
+        'http://localhost:5173, http://127.0.0.1:5173',
+    ).split(',')
+]
+
+
+# ── Django REST Framework ──
+# El frontend manda en cada petición:  Authorization: Token <token>
+# TokenAuthentication lee ese encabezado y llena request.user con el usuario.
+# Sin este bloque, DRF ignora el token y trata todo como AnonymousUser.
+REST_FRAMEWORK = {
+    'DEFAULT_AUTHENTICATION_CLASSES': [
+        'rest_framework.authentication.TokenAuthentication',
+    ],
+}
