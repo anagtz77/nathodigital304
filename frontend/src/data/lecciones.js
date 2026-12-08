@@ -63,7 +63,7 @@ export const PRACTICAS = [
     titulo: 'Escucha y elige', 
     descripcion: 'Oye una palabra y toca la imagen correcta.', 
     icono: '🔊',
-    imagen: '/img/lecciones/practica-2.jpg'
+    imagen: null, // ← EQUIPO 4: falta la imagen de esta práctica
   },
 ];
 
@@ -80,7 +80,7 @@ export const PALABRAS = [
   { id: 10, otomi: '', espanol: 'Familia', imagen: '/img/lecciones/familia.jpeg', audio: null },
   { id: 11, otomi: '', espanol: 'Amigo', imagen: '/img/lecciones/amigos.jpeg', audio: null },
   { id: 12, otomi: '', espanol: 'Comida', imagen: '/img/lecciones/comida.jpeg', audio: null },
-  { id: 13, otomi: '', espanol: 'Maíz', imagen: '/img/lecciones/maíz.jpeg', audio: null },
+  { id: 13, otomi: '', espanol: 'Maíz', imagen: '/img/lecciones/maiz.jpeg', audio: null },
   { id: 14, otomi: '', espanol: 'Perro', imagen: '/img/lecciones/perro.jpeg', audio: null },
   { id: 15, otomi: '', espanol: 'Gato', imagen: '/img/lecciones/gato.jpeg', audio: null },
   { id: 16, otomi: '', espanol: 'Pájaro', imagen: '/img/lecciones/pajaro.jpeg', audio: null },
