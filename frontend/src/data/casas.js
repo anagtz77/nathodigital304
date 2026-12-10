@@ -6,11 +6,15 @@ export const CASAS = [
     resumen: 'Objetos y lugares que guardan la memoria de la comunidad.',
     foto: '/img/casas/vestigios/principal.jpg',
     fotoAlt: 'Casa de resguardo de vestigios culturales',
-    descripcion: ['[Descripción de la casa: quién la cuida, qué resguarda y por qué es importante. Tomada de la cédula de levantamiento.]'],
+    descripcion: ['[Casa de resguardo de vestigios culturales]'],
     galeria: [{ src: '/img/casas/vestigios/Vestigio1.JPG', alt: 'Objetos antiguos sobre una mesa', pie: 'Vestigio 1' },
     { src: '/img/casas/vestigios/Vestigio2.JPG', alt: 'Piezas antiguas en una repisa', pie: 'Vestigio 2' },
     { src: '/img/casas/vestigios/Vestigio3.JPG', alt: 'Objetos antiguos en repisas de madera', pie: 'Vestigio 3' },],                   // ★ EQUIPO 3: [{ src, alt, pie }]
-    ubicacion: null,               // ★ EQUIPO 3: { referencia, mapaUrl }
+    ubicacion: {
+  referencia: 'Casa de resguardo de Vestigios Culturales. Consulta el mapa para llegar.',
+  mapaUrl: 'https://maps.app.goo.gl/yWw4kc5jBKtXZMpx9',
+  embedUrl: 'https://www.google.com/maps?q=19.803863,-99.412387&output=embed',
+},            // ★ EQUIPO 3: { referencia, mapaUrl }
   },
   {
     clave: 'comida',
@@ -19,14 +23,18 @@ export const CASAS = [
     resumen: 'Platillos, ingredientes y recetas que se heredan.',
     foto: '/img/casas/comida/principal.jpg',
     fotoAlt: 'Casa de resguardo de comida tradicional',
-    descripcion: ['[Descripción de la casa: quién la cuida, qué platillos resguarda, temporada y aroma característico.]'],
+    descripcion: ['[Casa de resguardo de comida]'],
     galeria: [ { src: '/img/casas/comida/comida1.jpg', alt: 'Platillo tradicional sobre un mantel azul', pie: 'Comida tradicional' },
     { src: '/img/casas/comida/comida2.jpg', alt: 'Platillo y bebida sobre un mantel azul', pie: 'Comida tradicional' },
     { src: '/img/casas/comida/comida3.jpg', alt: 'Cazuela de barro con comida tradicional', pie: 'Comida tradicional' },
     { src: '/img/casas/comida/comida4.jpg', alt: 'Cazuela de barro vista desde arriba', pie: 'Comida tradicional' },
     { src: '/img/casas/comida/comida5.jpg', alt: 'Platillo con verduras en un plato de barro', pie: 'Comida tradicional' },
     { src: '/img/casas/comida/comida6.jpg', alt: 'Platillo con limón en un plato de barro', pie: 'Comida tradicional' },],
-    ubicacion: null,
+    ubicacion: {
+  referencia: 'Casa de resguardo de Comida Tradicional. Consulta el mapa para llegar.',
+  mapaUrl: 'https://maps.app.goo.gl/esAtWCDcovL7VwaTA',
+  embedUrl: 'https://www.google.com/maps?q=19.792265,-99.418049&output=embed',
+},
   },
   {
     clave: 'lengua',
@@ -35,9 +43,13 @@ export const CASAS = [
     resumen: 'Cuentos, leyendas y palabras en ñätho.',
     foto: '/img/casas/lengua/principal.jpg',
     fotoAlt: 'Casa de resguardo de la lengua otomí',
-    descripcion: ['[Descripción de la casa: quién la cuida y qué cuentos, leyendas o cantos resguarda.]'],
+    descripcion: ['[Casa de resguardo de cuentos y leyendas.]'],
     galeria: [],
-    ubicacion: null,
+    ubicacion: {
+  referencia: 'Casa de resguardo de Lengua Otomí. Consulta el mapa para llegar.',
+  mapaUrl: 'https://maps.app.goo.gl/4QNwzaYg5J1e1zBi6',
+  embedUrl: 'https://www.google.com/maps?q=19.802075,-99.412304&output=embed',
+},
   },
   {
     clave: 'herbolaria',
@@ -46,12 +58,16 @@ export const CASAS = [
     resumen: 'Plantas medicinales y el saber de cómo usarlas.',
     foto: '/img/casas/herbolaria/principal.jpeg',
     fotoAlt: 'Casa de resguardo de herbolaria',
-    descripcion: ['[Descripción de la casa: quién la cuida y qué plantas y remedios resguarda.]'],
+    descripcion: ['[Casa de resguardo de herbolaria]'],
     galeria: [{ src: '/img/casas/herbolaria/herbolaria1.jpg', alt: 'Una persona alcanzando una planta con la mano', pie: 'plantas medicinales' },
     { src: '/img/casas/herbolaria/herbolaria2.jpg', alt: 'Flores blancas con centro amarillo', pie: 'plantas medicinales' },
     { src: '/img/casas/herbolaria/herbolaria3.jpg', alt: 'Una persona entre las plantas del huerto', pie: 'plantas medicinales' },
     { src: '/img/casas/herbolaria/herbolaria4.jpg', alt: 'Ramas y plantas en el huerto', pie: 'plantas medicinales' },],
-    ubicacion: null,
+    ubicacion:{
+  referencia: 'Casa de resguardo de Herbolaria. Consulta el mapa para llegar.',
+  mapaUrl: 'https://maps.app.goo.gl/9JqP5BQnJfcd6UK77',
+  embedUrl: 'https://www.google.com/maps?q=19.794986,-99.417078&output=embed',
+},
   },
   {
     clave: 'textiles',
@@ -60,9 +76,13 @@ export const CASAS = [
     resumen: 'Bordados y tejidos con figuras de la tradición otomí.',
     foto: '/img/casas/textiles/principal.JPG',
     fotoAlt: 'Casa de resguardo de textiles',
-    descripcion: ['[Descripción de la casa: quién la cuida, qué técnicas y figuras de bordado resguarda.]'],
+    descripcion: ['[Casa de resguardo de textiles]'],
     galeria: [],
-    ubicacion: null,
+    ubicacion: {
+  referencia: 'Casa de resguardo de Textiles. Consulta el mapa para llegar.',
+  mapaUrl: 'https://maps.app.goo.gl/1xid1GwP3sX8GW3h6',
+  embedUrl: 'https://www.google.com/maps?q=19.760214,-99.431050&output=embed',
+},
   },
   {
     clave: 'artes',
@@ -71,12 +91,16 @@ export const CASAS = [
     resumen: 'Música, danza y artesanías de la comunidad.',
     foto: '/img/casas/artes/principal.jpg',
     fotoAlt: 'Casa de resguardo de artes',
-    descripcion: ['[Descripción de la casa: quién la cuida y qué expresiones artísticas resguarda.]'],
+    descripcion: ['[Casa de resguardo de arte] '],
     galeria: [ { src: '/img/casas/artes/artes1.jpg', alt: 'Salón con pinturas y personas reunidas', pie: 'Exposición de cuadros' },
     { src: '/img/casas/artes/artes2.jpg', alt: 'Pintura de un paisaje nocturno colgada en un árbol', pie: 'Cuadro' },
     { src: '/img/casas/artes/artes3.jpg', alt: 'Pintura azul colgada en un árbol del bosque', pie: 'Cuadro' },
     { src: '/img/casas/artes/artes4.jpg', alt: 'Pinturas colgadas en un árbol al aire libre', pie: 'Cuadro' },],
-    ubicacion: null,
+    ubicacion:  {
+  referencia: 'Casa de resguardo de Artes. Consulta el mapa para llegar.',
+  mapaUrl: 'https://www.google.com/maps?q=19.778204,-99.426154',
+  embedUrl: 'https://www.google.com/maps?q=19.778204,-99.426154&output=embed',
+},
   },
 ]
  
