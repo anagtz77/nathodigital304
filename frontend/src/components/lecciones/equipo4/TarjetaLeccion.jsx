@@ -6,7 +6,10 @@ export default function TarjetaLeccion({ titulo, descripcion, icono, imagen, rut
       {imagen ? (
         <img src={imagen} alt="" loading="lazy" className="h-36 w-full bg-turquesa/20 object-cover" />
       ) : (
-        <div className="flex h-36 items-center justify-center bg-turquesa text-5xl" aria-hidden="true">{icono}</div>
+        /* 👇 AQUÍ SE CAMBIA EL TAMAÑO DEL EMOJI: cambia "text-[115px]" por el número en píxeles que quieras (ej. text-[125px]) */
+        <div className="flex h-36 items-center justify-center bg-turquesa text-[115px] leading-none transition-transform group-hover:scale-110" aria-hidden="true">
+          {icono}
+        </div>
       )}
       <div className="flex flex-1 flex-col p-5">
         {etiqueta && (

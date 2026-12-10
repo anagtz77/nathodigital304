@@ -15,7 +15,8 @@ export const CUENTOS = [
       'Tan feliz quedó Tío Cazador con su trofeo, que le dijo a Tío Conejo que ya no necesitaba el préstamo. Así, el astuto conejo se libró de todos los aprovechados y conservó intacto todo su maíz.'
     ],
     parrafosOto: ['', '', '', '', '', '', ''], // misma cantidad de párrafos que en español
-    audio: null, // ej. '/audio/cuentos/cuento-1.mp3'
+    audioEs: '/img/audios/cuento-es.mp3',
+    audio: '/img/audios/cuento.mp3',
   },
   {
     clave: 'poema-1',
@@ -29,7 +30,8 @@ export const CUENTOS = [
       `Eres el tesoro más grande que encontré en alta mar,\ny en cada paso que des, aquí sigo firme,\ncuidándote, creyendo en ti y empujando contigo.`
     ],
     parrafosOto: ['', '', ''],
-    audio: null,
+    audioEs: '/img/audios/poema-es.mp3',
+    audio: '/img/audios/poema.mp3',
   },
   {
     clave: 'leyenda-1',
@@ -45,7 +47,8 @@ export const CUENTOS = [
       'Cuando mires al Cielo y veas que el Sol cubre la Luna, es porque se reclina sobre ella y comienzan a amarse. Es, a ese acto de Amor, al que se le dio el nombre de Eclipse.'
     ],
     parrafosOto: ['', '', '', '', ''],
-    audio: null,
+    audioEs: '/img/audios/leyenda-es.mp3',
+    audio: '/img/audios/leyenda.mp3',
   },
 ];
 
@@ -55,7 +58,7 @@ export const PRACTICAS = [
     clave: 'primeras-palabras', 
     titulo: 'Mis primeras palabras', 
     descripcion: 'Tarjetas con imagen, palabra y sonido.', 
-    icono: '🃏',
+    icono: '🎮',
     imagen: '/img/lecciones/palabras.jpeg'
   },
   { 
@@ -68,26 +71,26 @@ export const PRACTICAS = [
 ];
 
 export const PALABRAS = [
-  { id: 1, otomi: '', espanol: 'Agua', imagen: '/img/lecciones/agua.jpeg', audio: null },
-  { id: 2, otomi: '', espanol: 'Tierra', imagen: '/img/lecciones/tierra.jpeg', audio: null },
-  { id: 3, otomi: '', espanol: 'Fuego', imagen: '/img/lecciones/fuego.jpeg', audio: null },
-  { id: 4, otomi: '', espanol: 'Sol', imagen: '/img/lecciones/sol.jpeg', audio: null },
-  { id: 5, otomi: '', espanol: 'Luna', imagen: '/img/lecciones/luna.jpeg', audio: null },
-  { id: 6, otomi: '', espanol: 'Río', imagen: '/img/lecciones/rio.jpeg', audio: null },
-  { id: 7, otomi: '', espanol: 'Árbol', imagen: '/img/lecciones/arbol.jpeg', audio: null },
-  { id: 8, otomi: '', espanol: 'Flor', imagen: '/img/lecciones/flor.jpeg', audio: null },
-  { id: 9, otomi: '', espanol: 'Casa', imagen: '/img/lecciones/casa.jpeg', audio: null },
-  { id: 10, otomi: '', espanol: 'Familia', imagen: '/img/lecciones/familia.jpeg', audio: null },
-  { id: 11, otomi: '', espanol: 'Amigo', imagen: '/img/lecciones/amigos.jpeg', audio: null },
-  { id: 12, otomi: '', espanol: 'Comida', imagen: '/img/lecciones/comida.jpeg', audio: null },
-  { id: 13, otomi: '', espanol: 'Maíz', imagen: '/img/lecciones/maiz.jpeg', audio: null },
-  { id: 14, otomi: '', espanol: 'Perro', imagen: '/img/lecciones/perro.jpeg', audio: null },
-  { id: 15, otomi: '', espanol: 'Gato', imagen: '/img/lecciones/gato.jpeg', audio: null },
-  { id: 16, otomi: '', espanol: 'Pájaro', imagen: '/img/lecciones/pajaro.jpeg', audio: null },
-  { id: 17, otomi: '', espanol: 'Camino', imagen: '/img/lecciones/camino.jpeg', audio: null },
-  { id: 18, otomi: '', espanol: 'Trabajo', imagen: '/img/lecciones/trabajo.jpeg', audio: null },
-  { id: 19, otomi: '', espanol: 'Escuela', imagen: '/img/lecciones/escuela.jpeg', audio: null },
-  { id: 20, otomi: '', espanol: 'Palabra', imagen: '/img/lecciones/palabra.jpeg', audio: null },
+  { id: 1, espanol: 'Agua', imagen: '/img/lecciones/agua.jpeg', audio: '/img/audios/agua.mp3' },
+  { id: 2, espanol: 'Tierra', imagen: '/img/lecciones/tierra.jpeg', audio: '/img/audios/tierra.mp3' },
+  { id: 3, espanol: 'Fuego', imagen: '/img/lecciones/fuego.jpeg', audio: '/img/audios/fuego.mp3' },
+  { id: 4, espanol: 'Sol', imagen: '/img/lecciones/sol.jpeg', audio: '/img/audios/sol.mp3' },
+  { id: 5, espanol: 'Luna', imagen: '/img/lecciones/luna.jpeg', audio: '/img/audios/luna.mp3' },
+  { id: 6, espanol: 'Río', imagen: '/img/lecciones/rio.jpeg', audio: '/img/audios/rio.mp3' },
+  { id: 7, espanol: 'Árbol', imagen: '/img/lecciones/arbol.jpeg', audio: '/img/audios/arbol.mp3' },
+  { id: 8, espanol: 'Flor', imagen: '/img/lecciones/flor.jpeg', audio: '/img/audios/flor.mp3' },
+  { id: 9, espanol: 'Casa', imagen: '/img/lecciones/Casa.jpg', audio: '/img/audios/casa.mp3' },
+  { id: 10, espanol: 'Familia', imagen: '/img/lecciones/familia.jpeg', audio: '/img/audios/familia.mp3' },
+  { id: 11, espanol: 'Amigo', imagen: '/img/lecciones/amigos.jpeg', audio: '/img/audios/amigo.mp3' },
+  { id: 12, espanol: 'Comida', imagen: '/img/lecciones/comida.jpeg', audio: '/img/audios/comida.mp3' },
+  { id: 13, espanol: 'Maíz', imagen: '/img/lecciones/maiz.jpeg', audio: '/img/audios/maiz.mp3' },
+  { id: 14, espanol: 'Perro', imagen: '/img/lecciones/perro.jpeg', audio: '/img/audios/perro.mp3' },
+  { id: 15, espanol: 'Gato', imagen: '/img/lecciones/gato.jpeg', audio: '/img/audios/gato.mp3' },
+  { id: 16, espanol: 'Pájaro', imagen: '/img/lecciones/pajaro.jpeg', audio: '/img/audios/pajaro.mp3' },
+  { id: 17, espanol: 'Camino', imagen: '/img/lecciones/camino.jpeg', audio: '/img/audios/camino.mp3' },
+  { id: 18, espanol: 'Trabajo', imagen: '/img/lecciones/trabajo.jpeg', audio: '/img/audios/trabajo.mp3' },
+  { id: 19, espanol: 'Escuela', imagen: '/img/lecciones/escuela.jpeg', audio: '/img/audios/escuela.mp3' },
+  { id: 20, espanol: 'Palabra', imagen: '/img/lecciones/palabra.jpeg', audio: '/img/audios/palabra.mp3' },
 ];
 
 export const buscarCuento = (clave) => CUENTOS.find((c) => c.clave === clave);
