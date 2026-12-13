@@ -1,11 +1,11 @@
 export const CASAS = [
   {
     clave: 'vestigios',            // va en la dirección: /casas/vestigios
-    nombre: 'Vestigios Culturales',
+    nombre: 'Vestigios Arqueológicos',
     icono: '🏺',
     resumen: 'Objetos y lugares que guardan la memoria de la comunidad.',
     foto: '/img/casas/vestigios/principal.jpg',
-    fotoAlt: 'Casa de resguardo de vestigios culturales',
+    fotoAlt: 'Casa de resguardo de vestigios arqueológicos',
     // ✎ Párrafos de arriba (debajo de la foto principal). Cada '...' es un párrafo.
     descripcion: [
       'La Casa de resguardo de Vestigios Arqueológicos guarda objetos que han aparecido en los terrenos y caminos de Las Moras. Son huellas de las personas que habitaron este lugar mucho antes que nosotros y nos ayudan a entender cómo vivían, qué comían y cómo trabajaban.',
@@ -28,7 +28,7 @@ export const CASAS = [
         texto: 'Cuencos y vasijas de barro que se usaban para guardar y servir alimentos. En la repisa de abajo hay piezas pequeñas de barro y piedra.' },
     ],
     ubicacion: {
-  referencia: 'Casa de resguardo de Vestigios Culturales. Consulta el mapa para llegar.',
+  referencia: 'Casa de resguardo de Vestigios Arqueológicos. Consulta el mapa para llegar.',
   mapaUrl: 'https://maps.app.goo.gl/yWw4kc5jBKtXZMpx9',
   embedUrl: 'https://www.google.com/maps?q=19.803863,-99.412387&output=embed',
 },            // ★ EQUIPO 3: { referencia, mapaUrl }
