@@ -6,10 +6,27 @@ export const CASAS = [
     resumen: 'Objetos y lugares que guardan la memoria de la comunidad.',
     foto: '/img/casas/vestigios/principal.jpg',
     fotoAlt: 'Casa de resguardo de vestigios culturales',
-    descripcion: ['[Casa de resguardo de vestigios culturales]'],
-    galeria: [{ src: '/img/casas/vestigios/Vestigio1.JPG', alt: 'Objetos antiguos sobre una mesa', pie: 'Vestigio 1' },
-    { src: '/img/casas/vestigios/Vestigio2.JPG', alt: 'Piezas antiguas en una repisa', pie: 'Vestigio 2' },
-    { src: '/img/casas/vestigios/Vestigio3.JPG', alt: 'Objetos antiguos en repisas de madera', pie: 'Vestigio 3' },],                   // ★ EQUIPO 3: [{ src, alt, pie }]
+    // ✎ Párrafos de arriba (debajo de la foto principal). Cada '...' es un párrafo.
+    descripcion: [
+      'La Casa de resguardo de Vestigios Arqueológicos guarda objetos que han aparecido en los terrenos y caminos de Las Moras. Son huellas de las personas que habitaron este lugar mucho antes que nosotros y nos ayudan a entender cómo vivían, qué comían y cómo trabajaban.',
+      'Aquí se conservan fragmentos de cerámica, vasijas, herramientas de piedra y otras piezas que la comunidad ha ido reuniendo y cuidando. Cada objeto cuenta una parte de la historia del pueblo otomí y es una razón para seguir protegiendo nuestro territorio.',
+    ],
+    // ✎ Texto que aparece debajo del título "Galería" (opcional; bórralo si no lo quieres)
+    galeriaTexto: [
+      'Estas son algunas de las piezas que se resguardan en la casa. Si encuentras un objeto antiguo, no lo muevas ni te lo lleves: avisa a la comunidad para que se pueda cuidar. Toca cualquier imagen para verla en grande.',
+    ],
+    // ✎ pie = título corto de la foto · texto = descripción más larga (opcional)
+    galeria: [
+      { src: '/img/casas/vestigios/Vestigio1.JPG', alt: 'Fragmentos de cerámica en una cazuela junto a herramientas de piedra',
+        pie: 'Tepalcates y herramientas de piedra',
+        texto: 'Fragmentos de cerámica antigua (tepalcates), algunos todavía con pintura, junto a piedras trabajadas a mano que se usaban para moler.' },
+      { src: '/img/casas/vestigios/Vestigio2.JPG', alt: 'Estante de madera con piedras trabajadas y un mapa de la zona',
+        pie: 'Piedras trabajadas',
+        texto: 'Piedras que fueron talladas y usadas como herramientas. Están acomodadas junto a un mapa que muestra dónde se encontraron.' },
+      { src: '/img/casas/vestigios/Vestigio3.JPG', alt: 'Vitrina con vasijas y cuencos de barro antiguos',
+        pie: 'Vasijas de barro',
+        texto: 'Cuencos y vasijas de barro que se usaban para guardar y servir alimentos. En la repisa de abajo hay piezas pequeñas de barro y piedra.' },
+    ],
     ubicacion: {
   referencia: 'Casa de resguardo de Vestigios Culturales. Consulta el mapa para llegar.',
   mapaUrl: 'https://maps.app.goo.gl/yWw4kc5jBKtXZMpx9',
@@ -23,13 +40,36 @@ export const CASAS = [
     resumen: 'Platillos, ingredientes y recetas que se heredan.',
     foto: '/img/casas/comida/principal.jpg',
     fotoAlt: 'Casa de resguardo de comida tradicional',
-    descripcion: ['[Casa de resguardo de comida]'],
-    galeria: [ { src: '/img/casas/comida/comida1.jpg', alt: 'Platillo tradicional sobre un mantel azul', pie: 'Comida tradicional' },
-    { src: '/img/casas/comida/comida2.jpg', alt: 'Platillo y bebida sobre un mantel azul', pie: 'Comida tradicional' },
-    { src: '/img/casas/comida/comida3.jpg', alt: 'Cazuela de barro con comida tradicional', pie: 'Comida tradicional' },
-    { src: '/img/casas/comida/comida4.jpg', alt: 'Cazuela de barro vista desde arriba', pie: 'Comida tradicional' },
-    { src: '/img/casas/comida/comida5.jpg', alt: 'Platillo con verduras en un plato de barro', pie: 'Comida tradicional' },
-    { src: '/img/casas/comida/comida6.jpg', alt: 'Platillo con limón en un plato de barro', pie: 'Comida tradicional' },],
+    // ✎ Párrafos de arriba (debajo de la foto principal). Cada '...' es un párrafo.
+    descripcion: [
+      'En la Casa de resguardo de Comida Tradicional se cuida la cocina que ha pasado de generación en generación en Las Moras. Aquí la comida no es solo alimento: es una forma de convivir, de agradecer a la tierra y de mantener viva la memoria de la comunidad.',
+      'Muchos de los ingredientes se siembran o se recolectan en el monte y la milpa: maíz, nopales, quelites, calabaza, jitomate y hierbas de olor. Se preparan con técnicas de siempre, como el nixtamal, el comal y la cazuela de barro.',
+    ],
+    // ✎ Texto que aparece debajo del título "Galería" (opcional; bórralo si no lo quieres)
+    galeriaTexto: [
+      'Estas fotografías se tomaron durante una comida compartida con la comunidad. Toca cualquier imagen para verla en grande.',
+    ],
+    // ✎ pie = título corto de la foto · texto = descripción más larga (opcional)
+    galeria: [
+      { src: '/img/casas/comida/comida1.jpg', alt: 'Tortillas hechas a mano, nopales y pepino sobre un mantel azul',
+        pie: 'Tortillas, nopales y pepino',
+        texto: 'Las tortillas se hacen a mano y se cuecen en el comal. Se acompañan de nopales y verduras frescas.' },
+      { src: '/img/casas/comida/comida2.jpg', alt: 'Jarra con agua fresca de color rosa',
+        pie: 'Agua fresca',
+        texto: 'Agua fresca preparada con frutas de temporada para acompañar la comida.' },
+      { src: '/img/casas/comida/comida3.jpg', alt: 'Cazuela de barro con nopales, jitomate y chile',
+        pie: 'Nopales guisados',
+        texto: 'Nopales con jitomate, cebolla y chile, servidos en cazuela de barro.' },
+      { src: '/img/casas/comida/comida4.jpg', alt: 'Cazuela de barro con jitomate, cebolla y cilantro',
+        pie: 'Salsa fresca',
+        texto: 'Jitomate, cebolla y cilantro picados: una salsa fresca que no falta en la mesa.' },
+      { src: '/img/casas/comida/comida5.jpg', alt: 'Cebolla y cilantro picados en un recipiente',
+        pie: 'Cebolla y cilantro',
+        texto: 'Ingredientes picados y listos para acompañar los platillos.' },
+      { src: '/img/casas/comida/comida6.jpg', alt: 'Cazuela de barro con calabacitas y quelites en caldo',
+        pie: 'Caldo de calabacitas y quelites',
+        texto: 'Calabacitas y quelites cocidos en caldo, un platillo sencillo hecho con lo que da la milpa.' },
+    ],
     ubicacion: {
   referencia: 'Casa de resguardo de Comida Tradicional. Consulta el mapa para llegar.',
   mapaUrl: 'https://maps.app.goo.gl/esAtWCDcovL7VwaTA',

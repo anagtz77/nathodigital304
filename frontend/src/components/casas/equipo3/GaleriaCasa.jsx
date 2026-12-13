@@ -1,5 +1,10 @@
 import { useEffect, useState } from 'react'
 
+// Datos que usa (en src/data/casas.js):
+//   casa.galeriaTexto → [ 'párrafo', ... ]   (opcional) texto debajo del título "Galería"
+//   casa.galeria      → [ { src, alt, pie, texto } ]
+//       pie   = título corto de la foto
+//       texto = descripción más larga (opcional)
 export default function GaleriaCasa({ casa }) {
   const [abierta, setAbierta] = useState(null) // foto que se ve en grande
 
@@ -18,9 +23,17 @@ export default function GaleriaCasa({ casa }) {
     <section className="mt-10" aria-label={`Galería de la casa de ${casa.nombre}`}>
       <h2 className="text-2xl font-extrabold">Galería</h2>
 
+      {casa.galeriaTexto?.length > 0 && (
+        <div className="mt-3 space-y-2 text-lg text-carbon/85">
+          {casa.galeriaTexto.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </div>
+      )}
+
       <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {casa.galeria.map((foto) => (
-          <figure key={foto.src} className="overflow-hidden rounded-2xl bg-white/70 shadow-md">
+          <figure key={foto.src} className="flex flex-col overflow-hidden rounded-2xl bg-white/70 shadow-md">
             <button
               type="button"
               onClick={() => setAbierta(foto)}
@@ -29,7 +42,12 @@ export default function GaleriaCasa({ casa }) {
             >
               <img src={foto.src} alt={foto.alt} loading="lazy" className="h-48 w-full bg-barro/20 object-cover" />
             </button>
-            {foto.pie && <figcaption className="p-3 text-sm text-carbon/80">{foto.pie}</figcaption>}
+            {(foto.pie || foto.texto) && (
+              <figcaption className="p-3">
+                {foto.pie && <p className="font-bold text-bosque-oscuro">{foto.pie}</p>}
+                {foto.texto && <p className="mt-1 text-sm text-carbon/80">{foto.texto}</p>}
+              </figcaption>
+            )}
           </figure>
         ))}
       </div>
@@ -50,8 +68,9 @@ export default function GaleriaCasa({ casa }) {
           >
             ✕ Cerrar
           </button>
-          <img src={abierta.src} alt={abierta.alt} className="max-h-[80vh] max-w-full rounded-xl object-contain" />
-          {abierta.pie && <p className="text-center text-manta">{abierta.pie}</p>}
+          <img src={abierta.src} alt={abierta.alt} className="max-h-[75vh] max-w-full rounded-xl object-contain" />
+          {abierta.pie && <p className="text-center text-lg font-bold text-manta">{abierta.pie}</p>}
+          {abierta.texto && <p className="max-w-2xl text-center text-manta/85">{abierta.texto}</p>}
         </div>
       )}
     </section>
