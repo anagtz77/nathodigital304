@@ -13,6 +13,9 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 import os
 from pathlib import Path
 import mimetypes
+
+from dotenv import load_dotenv
+
 mimetypes.add_type("text/css", ".css", True)
 mimetypes.add_type("text/javascript", ".js", True)
 
@@ -20,17 +23,37 @@ mimetypes.add_type("text/javascript", ".js", True)
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+# ── Variables de entorno ──
+# Se leen del archivo backend/.env (NO se sube a GitHub).
+# En la compu de los alumnos no hace falta: si no existe el .env,
+# se usan los valores de desarrollo de abajo y todo funciona igual que antes.
+load_dotenv(BASE_DIR / '.env')
 
-# Quick-start development settings - unsuitable for production
-# See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
-# SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-gw+v=8#w_gm!d66-$svrym38o3()ls81)@j(6hms6eekqx%(rx'
+def lista_env(nombre, por_defecto):
+    """Convierte 'a, b, c' en ['a', 'b', 'c'] (quita espacios y vacíos)."""
+    valor = os.getenv(nombre, por_defecto)
+    return [x.strip() for x in valor.split(',') if x.strip()]
 
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
 
-ALLOWED_HOSTS = []
+# DEBUG: True en desarrollo. En el servidor el .env dice DJANGO_DEBUG=False.
+DEBUG = os.getenv('DJANGO_DEBUG', 'True').strip().lower() in ('true', '1', 'si', 'sí')
+
+# SECRET_KEY: en el servidor SIEMPRE viene del .env.
+# La de respaldo solo sirve para desarrollo y ya es pública (estuvo en GitHub).
+SECRET_KEY = os.getenv(
+    'SECRET_KEY',
+    'django-insecure-solo-para-desarrollo-no-usar-en-servidor',
+)
+if not DEBUG and SECRET_KEY.startswith('django-insecure'):
+    raise RuntimeError('Falta SECRET_KEY en backend/.env (obligatoria con DJANGO_DEBUG=False).')
+
+# Dominios desde los que se puede llamar al backend.
+# Ejemplo en el servidor:  DJANGO_ALLOWED_HOSTS=tuusuario.pythonanywhere.com
+ALLOWED_HOSTS = lista_env(
+    'DJANGO_ALLOWED_HOSTS',
+    os.getenv('DJANGO_ALLOWED_HOST', 'localhost,127.0.0.1'),
+)
 
 
 # Application definition
@@ -131,21 +154,26 @@ STATIC_ROOT = BASE_DIR / 'staticfiles'
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
 
-MAILERS = {
-    'default': {
-        'BACKEND': 'django.core.mail.backends.console.EmailBackend',
-    },
-}
+# La plataforma no manda correos. En desarrollo se muestran en la consola;
+# en el servidor se deja la configuración por defecto de Django.
+if DEBUG:
+    MAILERS = {
+        'default': {
+            'BACKEND': 'django.core.mail.backends.console.EmailBackend',
+        },
+    }
 
-# CORS: el frontend de Vite corre en el puerto 5173.
-# .strip() quita los espacios que quedan después de cada coma.
-CORS_ALLOWED_ORIGINS = [
-    origen.strip()
-    for origen in os.getenv(
-        'CORS_ALLOWED_ORIGINS',
-        'http://localhost:5173, http://127.0.0.1:5173',
-    ).split(',')
-]
+# CORS: qué páginas pueden pedirle datos al backend.
+# Desarrollo: el frontend de Vite en el puerto 5173.
+# Servidor: la dirección de Cloudflare Pages, por ejemplo
+#   CORS_ALLOWED_ORIGINS=https://nathodigital.pages.dev
+CORS_ALLOWED_ORIGINS = lista_env(
+    'CORS_ALLOWED_ORIGINS',
+    'http://localhost:5173, http://127.0.0.1:5173',
+)
+
+# Para entrar al panel /admin desde https en el servidor.
+CSRF_TRUSTED_ORIGINS = [f'https://{h}' for h in ALLOWED_HOSTS if h not in ('localhost', '127.0.0.1')]
 
 
 # ── Django REST Framework ──
@@ -156,4 +184,17 @@ REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': [
         'rest_framework.authentication.TokenAuthentication',
     ],
+    # Por defecto todo pide sesión iniciada. Registro y login ya dicen AllowAny.
+    # Sin esto, pedir /api/progreso/ sin token tronaba con error 500.
+    'DEFAULT_PERMISSION_CLASSES': [
+        'rest_framework.permissions.IsAuthenticated',
+    ],
 }
+
+
+# ── Seguridad en el servidor (solo cuando DEBUG=False) ──
+if not DEBUG:
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+    SECURE_CONTENT_TYPE_NOSNIFF = True
