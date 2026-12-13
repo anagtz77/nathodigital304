@@ -152,13 +152,13 @@ export const CASAS = [
     ],
     // ✎ pie = título corto de la foto · texto = descripción más larga (opcional)
     galeria: [
-      { src: '/img/casas/textiles/textiles1.jpg', alt: 'Chaqueta café con figuras blancas de flores y grecas, colgada frente al bosque',
+      { src: '/img/casas/textiles/textiles1.jpeg', alt: 'Chaqueta café con figuras blancas de flores y grecas, colgada frente al bosque',
         pie: 'Chaqueta tradicional',
         texto: 'Chaqueta de terciopelo con figuras de flores, hojas y grecas aplicadas a mano, acompañada de una pañoleta roja.' },
-      { src: '/img/casas/textiles/textiles2.jpg', alt: 'Blusa tradicional naranja con flequillo de carrizo y flores de lentejuela',
+      { src: '/img/casas/textiles/textiles2.jpeg', alt: 'Blusa tradicional naranja con flequillo de carrizo y flores de lentejuela',
         pie: 'Blusa tradicional con flequillo',
         texto: 'Blusa naranja adornada con un flequillo hecho de carrizo, galón dorado y flores de lentejuela.' },
-      { src: '/img/casas/textiles/textiles3.jpg', alt: 'Mesa con mantel bordado en punto de cruz, servilletas, bolsas de lana y un huso con estambre',
+      { src: '/img/casas/textiles/textiles3.jpeg', alt: 'Mesa con mantel bordado en punto de cruz, servilletas, bolsas de lana y un huso con estambre',
         pie: 'Bordado y tejido',
         texto: 'Mantel bordado en punto de cruz, servilletas con orillas tejidas a gancho, bolsas de lana y el huso con el que se hila el estambre.' },
     ],
