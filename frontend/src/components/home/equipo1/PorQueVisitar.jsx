@@ -13,22 +13,28 @@ export default function PorQueVisitar() {
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-3">
-          <article className="rounded-3xl bg-white p-8 text-center shadow-md border-2 border-dashed border-maiz">
-            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-manta border-2 border-bosque text-4xl">🧵</div>
-            <h3 className="mt-5 text-2xl font-extrabold text-bosque-oscuro">Una cultura viva</h3>
-            <p className="mt-3 text-carbon/80 leading-relaxed">En Las Moras la tradición sigue viva en cada puntada. Las mujeres bordan a mano historias de su pueblo, los abuelos siguen hablando ñatho y cada color tiene un significado. Aquí no vienes a ver una cultura, vienes a vivirla, a tocarla y a llevarte un pedacito de ella en tu corazón.</p>
+          <article className="overflow-hidden rounded-3xl bg-white text-center shadow-md border-2 border-dashed border-maiz">
+            <img src="/img/comunidad/visitar-cultura.jpg" alt="Mujer tejiendo en telar de cintura amarrado a un árbol" loading="lazy" className="h-64 w-full object-cover object-[50%_35%]" />
+            <div className="p-8">
+              <h3 className="text-2xl font-extrabold text-bosque-oscuro">Una cultura viva</h3>
+              <p className="mt-3 text-carbon/80 leading-relaxed">En Las Moras la tradición sigue viva en cada puntada. Las mujeres bordan a mano historias de su pueblo, los abuelos siguen hablando ñatho y cada color tiene un significado. Aquí no vienes a ver una cultura, vienes a vivirla, a tocarla y a llevarte un pedacito de ella en tu corazón.</p>
+            </div>
           </article>
 
-          <article className="rounded-3xl bg-white p-8 text-center shadow-md border-2 border-dashed border-maiz">
-            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-manta border-2 border-bosque text-4xl">🌲</div>
-            <h3 className="mt-5 text-2xl font-extrabold text-bosque-oscuro">Naturaleza y calma</h3>
-            <p className="mt-3 text-carbon/80 leading-relaxed">Bosque, cerros y aire limpio. Sin ruido, sin prisa, sin tráfico. Solo el sonido del viento entre los árboles y tiempo para ti. Ven a caminar, a respirar profundo y a descansar de verdad.</p>
+          <article className="overflow-hidden rounded-3xl bg-white text-center shadow-md border-2 border-dashed border-maiz">
+            <img src="/img/comunidad/visitar-naturaleza.jpg" alt="Ganado bajo un árbol en un cerro, con la presa al fondo" loading="lazy" className="h-64 w-full object-cover object-[50%_62%]" />
+            <div className="p-8">
+              <h3 className="text-2xl font-extrabold text-bosque-oscuro">Naturaleza y calma</h3>
+              <p className="mt-3 text-carbon/80 leading-relaxed">Bosque, cerros y aire limpio. Sin ruido, sin prisa, sin tráfico. Solo el sonido del viento entre los árboles y tiempo para ti. Ven a caminar, a respirar profundo y a descansar de verdad.</p>
+            </div>
           </article>
 
-          <article className="rounded-3xl bg-white p-8 text-center shadow-md border-2 border-dashed border-maiz">
-            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-manta border-2 border-bosque text-4xl">❤️</div>
-            <h3 className="mt-5 text-2xl font-extrabold text-bosque-oscuro">Gente que te recibe</h3>
-            <p className="mt-3 text-carbon/80 leading-relaxed">Aquí no eres un turista más. Eres una visita que se espera con cariño. Te invitan a su mesa, te comparten su comida casera y te cuentan su vida como si fueras de la casa. La gente de Las Moras no solo te enseña su pueblo, te abre su corazón.</p>
+          <article className="overflow-hidden rounded-3xl bg-white text-center shadow-md border-2 border-dashed border-maiz">
+            <img src="/img/comunidad/visitar-gente.jpg" alt="Artesano de la comunidad mostrando una pieza en la sala de artes" loading="lazy" className="h-64 w-full object-cover object-[50%_38%]" />
+            <div className="p-8">
+              <h3 className="text-2xl font-extrabold text-bosque-oscuro">Gente que te recibe</h3>
+              <p className="mt-3 text-carbon/80 leading-relaxed">Aquí no eres un turista más. Eres una visita que se espera con cariño. Te invitan a su mesa, te comparten su comida casera y te cuentan su vida como si fueras de la casa. La gente de Las Moras no solo te enseña su pueblo, te abre su corazón.</p>
+            </div>
           </article>
         </div>
 
